@@ -27,6 +27,7 @@
         "group": "Features",
         "pages": [
           "features/agent-mode",
+          "features/choosing-a-model",
           "features/visual-editor",
           "features/code-editor",
           "features/image-generation",
