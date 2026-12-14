@@ -1,1 +1,0 @@
-Quickstart article should have

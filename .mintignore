@@ -1,0 +1,5 @@
+# Internal files: keep in the repo, never publish to docs.optidev.ai
+CLAUDE.md
+claude-dev/
+.claude/
+.agents/

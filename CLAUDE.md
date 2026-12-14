@@ -44,8 +44,7 @@ docs/
 │   └── payment-methods.mdx # Stripe integration
 ├── images/              # Static images for docs
 ├── logo/                # Brand assets
-├── snippets/            # Reusable MDX snippets
-└── claude-dev/          # Development notes (not published)
+└── snippets/            # Reusable MDX snippets
 ```
 
 ## Local Development
@@ -91,3 +90,7 @@ Use JSX `<img>` with `style` for sized images:
 ## Reference
 
 - Main product: the main product repo is `optiedge-kaze`. If you need to reference the main product code, ask the user to provide the path to their local clone.
+
+## Not published
+
+`.mintignore` keeps `CLAUDE.md`, `.claude/` and `.agents/` off the live site. Mintlify serves every other `.md`/`.mdx` file in this repo at a public URL, even when it is not in `docs.json` navigation. Do not commit working notes or prompts here.
